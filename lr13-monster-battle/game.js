@@ -79,3 +79,4 @@ if (getAlive(party).length > 0) {
 } else {
   console.log("💀 Поразка! Гоблін і Орк виявилися міцнішими.");
 }
+// LR13 game
